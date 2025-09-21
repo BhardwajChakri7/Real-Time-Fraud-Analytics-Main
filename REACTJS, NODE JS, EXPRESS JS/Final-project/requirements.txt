@@ -1,0 +1,8 @@
+flask
+flask-cors
+numpy
+pandas
+scikit-learn
+requests
+xgboost==1.7.6
+imbalanced-learn==0.11.0
